@@ -1,0 +1,92 @@
+.page-shell {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 48px 20px 72px;
+}
+
+.hero-card,
+.grid-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(145, 158, 190, 0.24);
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.hero-card {
+  padding: 32px;
+  margin-bottom: 24px;
+}
+
+.grid-card {
+  padding: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #4864f7;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 0.95;
+}
+
+.hero-copy {
+  max-width: 640px;
+  margin: 0 0 24px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.task-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.task-input {
+  min-width: 0;
+}
+
+:host ::ng-deep .dx-textbox,
+:host ::ng-deep .dx-button {
+  border-radius: 14px;
+}
+
+:host ::ng-deep .dx-datagrid {
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+:host ::ng-deep .dx-datagrid-headers {
+  background: #f8fafc;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .page-shell {
+    padding-top: 24px;
+  }
+
+  .hero-card,
+  .grid-card {
+    border-radius: 18px;
+  }
+
+  .hero-card {
+    padding: 24px;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+}
